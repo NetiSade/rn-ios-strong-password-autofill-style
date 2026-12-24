@@ -6,7 +6,7 @@ Minimal reproducer for React Native 0.89.1 (community template, New Architecture
 
 ```sh
 npm install
-npm start
+npx react-native spm update # generates the iOS package files, needed once after cloning
 npm run ios
 ```
 
